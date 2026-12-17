@@ -13,4 +13,5 @@ Hapus
 <img width="1600" height="892" alt="image" src="https://github.com/user-attachments/assets/7f34268a-42e6-4fea-9e81-50e56812b23d" />
 <img width="1600" height="891" alt="image" src="https://github.com/user-attachments/assets/42f8d569-5625-4f0d-beaf-ac184a1175ce" />
 Screenshot database Firebase
-![Uploading image.png…]()
+<img width="1600" height="724" alt="image" src="https://github.com/user-attachments/assets/525a2d29-9539-44a7-bb3e-9acac80f6491" />
+
