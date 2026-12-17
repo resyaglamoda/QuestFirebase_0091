@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Data Firebase</string>
+
+    <string name="entry_siswa">Tambah Siswa</string>
+    <string name="detail_siswa">Detail Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+    <string name="delete_siswa">Hapus Siswa</string>
+
+    <string name="nama">Nama Siswa</string>
+    <string name="alamat">Alamat</string>
+    <string name="telpon">Nomor Telepon</string>
+
+    <string name="btn_submit">Simpan</string>
+    <string name="required_field">Semua kolom wajib diisi.</string>
+
+    <string name="back">Kembali</string>
+    <string name="loading">Memuat data...</string>
+    <string name="gagal">Gagal mengambil data</string>
+    <string name="retry">Coba Lagi</string>
+</resources>
